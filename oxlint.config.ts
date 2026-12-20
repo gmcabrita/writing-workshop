@@ -1,5 +1,8 @@
 import cloudflareConfig from "@cloudflare/oxlint-config";
 import { recommended as effectRecommended } from "@effect/tsgo/oxlint-presets";
+// package.json pins @nkzw/oxlint-config to the exact version that
+// @cloudflare/oxlint-config depends on. A second copy makes oxlint fail with
+// "Plugin name ... is already registered".
 import nkzwConfig from "@nkzw/oxlint-config/with-sorting";
 import { defineConfig } from "oxlint";
 

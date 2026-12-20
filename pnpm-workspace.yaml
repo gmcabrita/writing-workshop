@@ -1,0 +1,3 @@
+permissions:
+  "@cloudflare/oxlint-config":
+    skills: true
