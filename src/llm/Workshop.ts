@@ -204,7 +204,7 @@ export class Workshop extends Context.Service<
 
         // The raw reply is not stored. Log it so a pass that returns fewer
         // notes than expected can be checked in the browser console.
-        // oxlint-disable-next-line no-console
+        // oxlint-disable-next-line no-console -- deliberate: the raw reply is not stored anywhere else.
         console.debug("[workshop] model reply", raw);
 
         return yield* parseSuggestions(raw, request.subject);

@@ -44,5 +44,6 @@ export default defineConfig({
   ],
   rules: {
     complexity: ["error", { max: 12 }],
+    "no-console": "error",
   },
 });
